@@ -346,7 +346,7 @@ function refresh() {
   $('saveBtn').disabled = !marks.length;
   $('undoMark').disabled = !undoStack.length;
   $('redoMark').disabled = !redoStack.length;
-  $('exportSig').disabled = !signatures.length;
+  $('exportSig').disabled = $('sharedHint').hidden = !signatures.length;
   $('checkHint').textContent = stamp
     ? '문서에서 체크할 곳을 클릭하세요. 끝내려면 Esc를 누르거나 체크를 다시 누르세요.'
     : '색을 고른 뒤 문서를 클릭하면 그 자리에 ✓가 찍힙니다.';
